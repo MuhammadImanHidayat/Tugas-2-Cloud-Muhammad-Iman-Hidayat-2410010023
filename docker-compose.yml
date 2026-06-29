@@ -1,0 +1,21 @@
+
+
+services:
+  web-app:
+    build: .
+    container_name: aplikasi-web-tugas2
+    ports:
+      - "3000:3000"
+    environment:
+      - DB_HOST=db-service
+    depends_on:
+      - db-service
+
+  db-service:
+    image: mysql:8.0 # atau postgres:alpine tergantung kebutuhanmu
+    container_name: database-tugas2
+    environment:
+      MYSQL_ROOT_PASSWORD: rahasia_tugas_cloud
+      MYSQL_DATABASE: db_tugas
+    ports:
+      - "3306:3306"

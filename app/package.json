@@ -1,0 +1,12 @@
+{
+  "name": "tugas-cloud-docker",
+  "version": "1.0.0",
+  "description": "Aplikasi web sederhana untuk tugas kuliah",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
